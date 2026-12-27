@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spiccato Dev</string>
+
+    <string name="songs">Songs</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="untitled">Untitled</string>
+    <string name="now_playing">Now playing</string>
+    <string name="track_skipped">Couldn’t play “%1$s” — skipped</string>
+
+    <string name="permission_title">Music access</string>
+    <string name="permission_body">Spiccato needs access to audio files on this device to build your library. Nothing is uploaded.</string>
+    <string name="permission_action">Allow access</string>
+    <string name="permission_blocked_body">Audio access is turned off. Open Settings, go to Permissions, and allow Music and audio.</string>
+    <string name="permission_settings">Open Settings</string>
+    <string name="scanning">Scanning library…</string>
+    <string name="empty_title">No music found</string>
+    <string name="empty_body">Add audio files to this device and scan again.</string>
+    <string name="failed_title">Couldn’t read library</string>
+    <string name="failed_body">Media storage didn’t respond. Try scanning again.</string>
+    <string name="scan_again">Scan again</string>
+
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="repeat">Repeat</string>
+    <string name="repeat_all">All</string>
+    <string name="repeat_one">One</string>
+    <string name="close_player">Close player</string>
+    <string name="queue">Queue</string>
+    <string name="remove_from_queue">Remove %1$s from queue</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="seek_position">Seek position</string>
+    <string name="seek_value">%1$s of %2$s</string>
+    <string name="buffering">Loading…</string>
+    <string name="playback_error">Couldn’t play this file</string>
+    <string name="nothing_playing">Nothing playing</string>
+
+    <string name="lyrics_none">No lyrics found</string>
+    <string name="lyrics_folder_body">Choose your music folder to load .lrc files saved alongside your tracks.</string>
+    <string name="lyrics_folder_action">Choose folder</string>
+    <string name="lyrics_folder_unsupported">Choose a folder on internal storage or your SD card.</string>
+</resources>
