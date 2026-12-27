@@ -1,8 +1,6 @@
-# Local Player
+# Spiccato
 
 A local-first Android music player: Kotlin, Jetpack Compose, Material 3 and Media3. It has no internet permission, so it cannot send anything anywhere.
-
-The app name and package (`app.localplayer`) are placeholders.
 
 ## Build
 
@@ -48,7 +46,7 @@ Automated tests can't cover real audio hardware or system behaviour. Check these
 - [ ] Notification and lock screen: play/pause, previous, next and seeking work and show the cover.
 - [ ] Swiping the app away keeps playing music alive, and closes the player if it was paused.
 - [ ] Unplugging headphones pauses. A phone call pauses, then resumes.
-- [ ] Pause mid-song, then run `adb shell am kill app.localplayer` with the app in the background. Reopening shows the same queue, track and position, paused.
+- [ ] Pause mid-song, then run `adb shell am kill com.overcast.spiccato.kennebec` with the app in the background. Reopening shows the same queue, track and position, paused.
 - [ ] After that, a headset play button resumes without opening the app.
 - [ ] Android 17: repeat the first two after `adb shell cmd audio set-enable-hardening enable`.
 
